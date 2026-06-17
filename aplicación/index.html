@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>StudyApp</title>
+
+<style>
+body{
+    font-family: Arial, sans-serif;
+    margin:0;
+    background:#f4f4f4;
+}
+
+header{
+    background:#4a6cf7;
+    color:white;
+    text-align:center;
+    padding:40px;
+}
+
+.contenedor{
+    max-width:1000px;
+    margin:auto;
+    padding:20px;
+}
+
+.tarjetas{
+    display:flex;
+    gap:20px;
+    flex-wrap:wrap;
+    justify-content:center;
+}
+
+.tarjeta{
+    background:white;
+    width:250px;
+    padding:20px;
+    border-radius:10px;
+    box-shadow:0 0 10px rgba(0,0,0,0.1);
+    text-align:center;
+}
+
+.tarjeta:hover{
+    transform:scale(1.05);
+    transition:0.3s;
+}
+
+button{
+    background:#4a6cf7;
+    color:white;
+    border:none;
+    padding:10px 20px;
+    border-radius:5px;
+    cursor:pointer;
+}
+</style>
+
+</head>
+<body>
+
+<header>
+    <h1>📚 StudyApp</h1>
+    <p>La aplicación que te ayuda a organizar tu vida estudiantil.</p>
+</header>
+
+<div class="contenedor">
+    <h2>Funciones principales</h2>
+
+    <div class="tarjetas">
+        <div class="tarjeta">
+            <h3>📝 Tareas</h3>
+            <p>Registra y controla todas tus actividades escolares.</p>
+        </div>
+
+        <div class="tarjeta">
+            <h3>⏰ Recordatorios</h3>
+            <p>Recibe alertas para entregar trabajos a tiempo.</p>
+        </div>
+
+        <div class="tarjeta">
+            <h3>📅 Horarios</h3>
+            <p>Organiza tus clases y actividades diarias.</p>
+        </div>
+    </div>
+
+    <br><br>
+
+    <center>
+        <button>Descargar App</button>
+    </center>
+</div>
+
+</body>
+</html>
